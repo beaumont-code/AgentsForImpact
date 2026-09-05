@@ -11,6 +11,8 @@ import config
 from orchestrator import Orchestrator
 
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(description="Third Eye - AI Vision Assistant")
     parser.add_argument(
